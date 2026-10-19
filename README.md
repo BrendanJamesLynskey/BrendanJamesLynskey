@@ -3,7 +3,7 @@
 A staff-level engineer across hardware (RTL and FPGA, DSP, signal integrity) and agentic AI. More than 25 years in
 hardware, and I write the software too.
 
-**[Portfolio home →](https://brendan-lynskey.vercel.app/)** · [CV](https://brendan-lynskey.vercel.app/cv/) · [How I check the numbers](https://brendan-lynskey.vercel.app/checks/) · [Hardware, DSP and signal integrity](https://brendan-lynskey.vercel.app/#hardware)
+**[Home →](https://brendan-lynskey.vercel.app/)** · [Portfolio](https://brendan-lynskey.vercel.app/sites/) · [CV](https://brendan-lynskey.vercel.app/cv/) · [How I check the numbers](https://brendan-lynskey.vercel.app/checks/) · [Hardware, DSP and signal integrity](https://brendan-lynskey.vercel.app/sites/#hardware)
 
 ## Sixteen interactive sites, in four tracks
 
@@ -28,4 +28,4 @@ Each site is computed and animated by a tested model, and each is checked agains
 | [LLMs index](https://brendanjameslynskey.github.io/LLMs/) | 41 sub-hubs listing 275 decks | The deck library behind the sites |
 
 <sub>Built with Claude Code as an agentic engineering workflow: I specify the work, set the verification rules and
-check the numbers; commits made this way carry a Co-Authored-By line. More on the [portfolio home](https://brendan-lynskey.vercel.app/#built).</sub>
+check the numbers; commits made this way carry a Co-Authored-By line. More on the [portfolio](https://brendan-lynskey.vercel.app/sites/#built).</sub>
