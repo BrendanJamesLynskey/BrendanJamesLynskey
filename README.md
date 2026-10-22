@@ -3,7 +3,7 @@
 A staff-level engineer across hardware (RTL and FPGA, DSP, signal integrity), software and agentic AI. More than 25
 years in hardware; for the last two years, almost entirely software (agentic AI in Python).
 
-**[Home →](https://brendan-lynskey.vercel.app/)** · [Portfolio](https://brendan-lynskey.vercel.app/sites/) · [CV](https://brendan-lynskey.vercel.app/cv/) · [How I check the numbers](https://brendan-lynskey.vercel.app/checks/) · [Hardware, DSP and signal integrity](https://brendan-lynskey.vercel.app/sites/#hardware)
+**[Home →](https://brendanlynskey.com/)** · [Portfolio](https://brendanlynskey.com/sites/) · [CV](https://brendanlynskey.com/cv/) · [How I check the numbers](https://brendanlynskey.com/checks/) · [Hardware, DSP and signal integrity](https://brendanlynskey.com/sites/#hardware)
 
 ## Sixteen interactive sites, in four tracks
 
@@ -18,7 +18,7 @@ Each site is computed and animated by a tested model, and each is checked agains
 
 ## Browse the library
 
-The slide-deck series behind the sites, by subject (also on the [home page](https://brendan-lynskey.vercel.app/library/)). Each index lists
+The slide-deck series behind the sites, by subject (also on the [home page](https://brendanlynskey.com/library/)). Each index lists
 everything in it; each series hub lists its decks in reading order.
 
 | Index | Series hubs |
@@ -42,4 +42,4 @@ everything in it; each series hub lists its decks in reading order.
 | [Transformer decoder in RTL](https://github.com/BrendanJamesLynskey/LLM_Transformer_Decoder_RTL) | A synthesisable SystemVerilog pre-norm decoder block with a KV cache, in Q8.8 fixed point | 84 passing tests: 54 bit-accurate against a Python golden model, 30 RTL simulations |
 
 <sub>Built with Claude Code as an agentic engineering workflow: I specify the work, set the verification rules and
-check the numbers; commits made this way carry a Co-Authored-By line. More on the [portfolio](https://brendan-lynskey.vercel.app/sites/#built).</sub>
+check the numbers; commits made this way carry a Co-Authored-By line. More on the [portfolio](https://brendanlynskey.com/sites/#built).</sub>
