@@ -1,7 +1,7 @@
 # Brendan Lynskey
 
-A staff-level engineer across hardware (RTL and FPGA, DSP, signal integrity) and agentic AI. More than 25 years in
-hardware, and I write the software too.
+A staff-level engineer across hardware (RTL and FPGA, DSP, signal integrity), software and agentic AI. More than 25
+years in hardware; for the last two years, almost entirely software (agentic AI in Python).
 
 **[Home →](https://brendan-lynskey.vercel.app/)** · [Portfolio](https://brendan-lynskey.vercel.app/sites/) · [CV](https://brendan-lynskey.vercel.app/cv/) · [How I check the numbers](https://brendan-lynskey.vercel.app/checks/) · [Hardware, DSP and signal integrity](https://brendan-lynskey.vercel.app/sites/#hardware)
 
