@@ -1,7 +1,7 @@
 # Brendan Lynskey
 
 A staff-level engineer across hardware (RTL and FPGA, DSP, signal integrity), software and agentic AI. More than 25
-years in hardware; for the last two years, almost entirely software (agentic AI in Python).
+years in hardware; for the last two years, mostly software (agentic AI in Python).
 
 **[Home →](https://brendanlynskey.com/)** · [Portfolio](https://brendanlynskey.com/sites/) · [CV](https://brendanlynskey.com/cv/) · [How I check the numbers](https://brendanlynskey.com/checks/) · [Hardware, DSP and signal integrity](https://brendanlynskey.com/sites/#hardware)
 
